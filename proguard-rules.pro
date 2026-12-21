@@ -1,0 +1,1 @@
+# Atlasbook ProGuard rules
